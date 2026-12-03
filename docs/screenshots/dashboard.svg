@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#e2eef2"/>
+<rect x="28" y="24" width="1384" height="72" rx="20" fill="#ffffff"/>
+<circle cx="60" cy="60" r="14" fill="#0e7490"/>
+<text x="86" y="66" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Clearmill  ·  Weekly Hotel Review</text>
+<text x="1380" y="66" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Oslo</text>
+<rect x="28" y="116" width="430" height="250" rx="24" fill="#0e7490"/>
+<text x="52" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Rooms in house</text>
+<text x="52" y="214" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="40" font-weight="700" text-anchor="start">kr33,828</text>
+<text x="52" y="260" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">NOK</text>
+<text x="52" y="320" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">MVA 25%</text>
+<rect x="474" y="116" width="450" height="250" rx="24" fill="#ffffff"/>
+<text x="498" y="156" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">This week</text>
+<rect x="498.0" y="215.6" width="43.25" height="114.4" rx="6" fill="#62a5b7"/>
+<rect x="549.25" y="261.06666666666666" width="43.25" height="68.93333333333334" rx="6" fill="#62a5b7"/>
+<rect x="600.5" y="206.8" width="43.25" height="123.2" rx="6" fill="#62a5b7"/>
+<rect x="651.75" y="252.26666666666665" width="43.25" height="77.73333333333333" rx="6" fill="#62a5b7"/>
+<rect x="703.0" y="198.0" width="43.25" height="132.0" rx="6" fill="#62a5b7"/>
+<rect x="754.25" y="243.46666666666667" width="43.25" height="86.53333333333333" rx="6" fill="#62a5b7"/>
+<rect x="805.5" y="288.93333333333334" width="43.25" height="41.06666666666667" rx="6" fill="#62a5b7"/>
+<rect x="856.75" y="234.66666666666669" width="43.25" height="95.33333333333333" rx="6" fill="#0e7490"/>
+<rect x="940" y="116" width="472" height="250" rx="24" fill="#ffffff"/>
+<text x="964" y="156" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Arrivals</text>
+<text x="964" y="210" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="48" font-weight="700" text-anchor="start">66</text>
+<text x="964" y="260" fill="#0e7490" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">In house</text>
+<text x="964" y="300" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">16 on shift in Oslo</text>
+<rect x="28" y="386" width="700" height="486" rx="24" fill="#ffffff"/>
+<text x="52" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Folio</text>
+<rect x="52" y="450" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="472" r="8" fill="#0e7490"/>
+<text x="94" y="470" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Elena Moreau</text>
+<text x="94" y="486" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">In house · Oslo</text>
+<text x="686" y="477" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">kr1,346</text>
+<rect x="52" y="502" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="524" r="8" fill="#bcd8e0"/>
+<text x="94" y="522" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Jonas Costa</text>
+<text x="94" y="538" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due in · Oslo</text>
+<text x="686" y="529" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">kr1,370</text>
+<rect x="52" y="554" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="576" r="8" fill="#bcd8e0"/>
+<text x="94" y="574" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Ines Moreau</text>
+<text x="94" y="590" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due out · Oslo</text>
+<text x="686" y="581" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">kr1,394</text>
+<rect x="52" y="606" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="628" r="8" fill="#bcd8e0"/>
+<text x="94" y="626" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Hugo Costa</text>
+<text x="94" y="642" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Hold · Oslo</text>
+<text x="686" y="633" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">kr1,418</text>
+<rect x="744" y="386" width="668" height="230" rx="24" fill="#ffffff"/>
+<text x="768" y="424" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Books on this desk</text>
+<rect x="1040" y="456" width="210" height="8" rx="4" fill="#0e7490"/>
+<text x="768" y="468" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Folio</text>
+<rect x="1040" y="478" width="140" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="490" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Guest</text>
+<rect x="1040" y="500" width="70" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="512" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Money record</text>
+<rect x="1040" y="522" width="224" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="534" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Person</text>
+<rect x="1040" y="544" width="154" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="556" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Supplier</text>
+<rect x="1040" y="566" width="84" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Entry</text>
+<rect x="744" y="632" width="668" height="240" rx="24" fill="#0b3b4e"/>
+<text x="768" y="676" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Money record</text>
+<text x="768" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Clara Moreau</text>
+<text x="1360" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">kr1,368</text>
+<text x="768" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Soren Costa</text>
+<text x="1360" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">kr1,392</text>
+<text x="768" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Petra Moreau</text>
+<text x="1360" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">kr1,416</text>
+<text x="768" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Nolan Costa</text>
+<text x="1360" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">kr1,440</text>
+</svg>
